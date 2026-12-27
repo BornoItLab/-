@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Hind Siliguri", "Noto Sans Bengali", system-ui, sans-serif;
+  --font-sans: "Noto Sans Bengali", "Hind Siliguri", system-ui, sans-serif;
+  --color-market-bg: #F8F9F7;
+  --color-market-surface: #FFFFFF;
+  --color-market-border: #E2E6DF;
+  --color-market-ink: #171E19;
+  --color-market-muted: #56635A;
+  --color-market-accent: #165B3A;
+  --color-market-accent-hover: #10462C;
+  --color-market-tint: #EBF3EE;
+  --color-market-amber: #A15207;
+  --color-market-amber-tint: #FBF4EB;
+  --color-market-rose: #9E2A2B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-market-bg);
+    color: var(--color-market-ink);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, select, input, textarea {
+    outline-color: var(--color-market-accent);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
